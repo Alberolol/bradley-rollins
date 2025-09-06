@@ -1,14 +1,70 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base colors - dark theme from Webflow */
+  --background: #000000;
+  --foreground: #ffffff;
+  
+  /* Primary brand colors - golden/yellow from Webflow */
+  --primary: #f59e0b;
+  --primary-dark: #d97706;
+  --primary-light: #fbbf24;
+  
+  /* Secondary colors - white text and muted tones */
+  --secondary: #e5e7eb;
+  --secondary-light: #f3f4f6;
+  --secondary-dark: #9ca3af;
+  
+  /* Accent colors - dark backgrounds with golden accents */
+  --accent: #1f2937;
+  --accent-light: #374151;
+  --accent-dark: #111827;
+  
+  /* Golden theme colors */
+  --gold: #fbbf24;
+  --gold-dark: #f59e0b;
+  --gold-light: #fde047;
+  --tertiary: #10b981;
+  --tertiary-dark: #059669;
+  --warning: #f59e0b;
+  --error: #ef4444;
 }
 
 @theme inline {
+  /* Base colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  
+  /* Primary colors (golden theme) */
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
+  
+  /* Secondary colors */
+  --color-secondary: var(--secondary);
+  --color-secondary-light: var(--secondary-light);
+  --color-secondary-dark: var(--secondary-dark);
+  
+  /* Accent colors */
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-accent-dark: var(--accent-dark);
+  
+  /* Golden colors */
+  --color-gold: var(--gold);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-light: var(--gold-light);
+  
+  /* Additional colors */
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-dark: var(--tertiary-dark);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  
+  /* Fonts */
+  --font-titles: var(--font-titles);
+  --font-body: var(--font-body);
+  --font-sans: var(--font-body);
   --font-mono: var(--font-geist-mono);
 }
 
@@ -22,5 +78,211 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+}
+
+/* Typography Rules */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-titles);
+}
+
+/* Specific title classes */
+.font-titles {
+  font-family: var(--font-titles);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Main text content */
+p, span, div, a, button, nav, footer {
+  font-family: var(--font-body);
+}
+
+/* Glitchy neon animations */
+@keyframes glitch-glow {
+  0%, 100% { 
+    opacity: 0.4; 
+    transform: translateX(0); 
+  }
+  20% { 
+    opacity: 0.8; 
+    transform: translateX(-1px); 
+  }
+  40% { 
+    opacity: 0.2; 
+    transform: translateX(1px); 
+  }
+  60% { 
+    opacity: 0.6; 
+    transform: translateX(-0.5px); 
+  }
+  80% { 
+    opacity: 0.9; 
+    transform: translateX(0.5px); 
+  }
+}
+
+@keyframes glitch-glow-delayed {
+  0%, 100% { 
+    opacity: 0.2; 
+    transform: translateY(0); 
+  }
+  25% { 
+    opacity: 0.6; 
+    transform: translateY(-0.5px); 
+  }
+  50% { 
+    opacity: 0.1; 
+    transform: translateY(0.5px); 
+  }
+  75% { 
+    opacity: 0.4; 
+    transform: translateY(-0.25px); 
+  }
+}
+
+@keyframes glitch-text {
+  0%, 100% { 
+    opacity: 0.6; 
+    transform: translateX(0) skew(0deg); 
+  }
+  10% { 
+    opacity: 0.9; 
+    transform: translateX(-2px) skew(1deg); 
+  }
+  20% { 
+    opacity: 0.3; 
+    transform: translateX(2px) skew(-1deg); 
+  }
+  30% { 
+    opacity: 0.8; 
+    transform: translateX(-1px) skew(0.5deg); 
+  }
+  40% { 
+    opacity: 0.1; 
+    transform: translateX(1px) skew(-0.5deg); 
+  }
+  50% { 
+    opacity: 0.7; 
+    transform: translateX(0) skew(0deg); 
+  }
+}
+
+@keyframes glitch-text-delayed {
+  0%, 100% { 
+    opacity: 0.3; 
+    transform: translateY(0) scaleX(1); 
+  }
+  15% { 
+    opacity: 0.7; 
+    transform: translateY(-1px) scaleX(0.98); 
+  }
+  30% { 
+    opacity: 0.1; 
+    transform: translateY(1px) scaleX(1.02); 
+  }
+  45% { 
+    opacity: 0.5; 
+    transform: translateY(-0.5px) scaleX(0.99); 
+  }
+  60% { 
+    opacity: 0.8; 
+    transform: translateY(0.5px) scaleX(1.01); 
+  }
+}
+
+.animate-glitch-glow {
+  animation: glitch-glow 3s infinite ease-in-out;
+}
+
+.animate-glitch-glow-delayed {
+  animation: glitch-glow-delayed 3.5s infinite ease-in-out 0.5s;
+}
+
+.animate-glitch-text {
+  animation: glitch-text 4s infinite ease-in-out;
+}
+
+.animate-glitch-text-delayed {
+  animation: glitch-text-delayed 4.5s infinite ease-in-out 0.8s;
+}
+
+/* Simplified glitch animation for text */
+@keyframes glitch-text-simple {
+  0%, 90%, 100% { 
+    text-shadow: 
+      0 0 5px var(--primary),
+      0 0 10px var(--primary),
+      0 0 15px var(--primary);
+    opacity: 1;
+  }
+  92% { 
+    text-shadow: 
+      2px 0 var(--primary),
+      -2px 0 var(--primary),
+      0 0 5px var(--primary),
+      0 0 10px var(--primary);
+    opacity: 0.8;
+  }
+  94% { 
+    text-shadow: 
+      -1px 0 var(--primary),
+      1px 0 var(--primary),
+      0 0 5px var(--primary);
+    opacity: 0.9;
+  }
+  96% { 
+    text-shadow: 
+      1px 0 var(--primary),
+      -1px 0 var(--primary),
+      0 0 10px var(--primary);
+    opacity: 0.7;
+  }
+  98% { 
+    text-shadow: 
+      0 0 5px var(--primary),
+      0 0 10px var(--primary),
+      0 0 15px var(--primary);
+    opacity: 1;
+  }
+}
+
+.animate-glitch-text-simple {
+  animation: glitch-text-simple 3s infinite ease-in-out;
+}
+
+/* Simple box-shadow glow that won't escape */
+@keyframes glow-box {
+  0%, 100% { 
+    box-shadow: 
+      0 0 10px var(--primary),
+      0 0 20px var(--primary),
+      0 0 30px var(--primary);
+  }
+  50% { 
+    box-shadow: 
+      0 0 15px var(--primary),
+      0 0 25px var(--primary),
+      0 0 35px var(--primary);
+  }
+}
+
+.animate-glow-box {
+  animation: glow-box 2s infinite ease-in-out;
+}
+
+/* Continuous sliding animation for carousel */
+@keyframes slide-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-slide-left {
+  animation: slide-left 30s linear infinite;
 }
