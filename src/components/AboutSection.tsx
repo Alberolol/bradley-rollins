@@ -19,8 +19,8 @@ export default function AboutSection() {
               <p className="text-3xl lg:text-5xl text-foreground leading-snug font-bold text-left">
                 <span className="text-primary font-medium">Bradley & Rollins</span>
                 {' '}est une entreprise de cyberdéfense mettant en avant une approche axée sur{' '}
-                <span className="text-primary font-medium italic">l'innovation</span>
-                . Nous aidons des centaines de clients au Canada à déjouer les cyberattaques en les aidant notamment à réduire leur surface d'attaque afin de{' '}
+                <span className="text-primary font-medium italic">l&apos;innovation</span>
+                . Nous aidons des centaines de clients au Canada à déjouer les cyberattaques en les aidant notamment à réduire leur surface d&apos;attaque afin de{' '}
                 <span className="text-primary font-medium italic">sécuriser et protéger</span>
                 {' '}les entreprises des cybermenaces.
               </p>

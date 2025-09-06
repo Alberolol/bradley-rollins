@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null)
-  const [mouseX, setMouseX] = useState(0)
+  // const [mouseX, setMouseX] = useState(0) // Removed unused variable
   const [isVisible, setIsVisible] = useState(true)
 
   useEffect(() => {
@@ -48,7 +48,7 @@ export default function Hero() {
       const x = e.clientX
       const windowWidth = window.innerWidth
       const mousePercentage = x / windowWidth
-      setMouseX(mousePercentage)
+      // setMouseX(mousePercentage) // Commented out unused state setter
       
       // Control video playback based on mouse position
       if (videoRef.current) {
@@ -81,7 +81,7 @@ export default function Hero() {
 
     window.addEventListener('mousemove', handleMouseMove)
     return () => window.removeEventListener('mousemove', handleMouseMove)
-  }, [])
+  }, [isVisible])
 
   return (
     <section id="hero-section" className="bg-background sticky top-20 overflow-hidden" style={{ height: 'calc(100vh - 5rem)' }}>
@@ -120,7 +120,7 @@ export default function Hero() {
                   La cybersécurité au service<br />
                   de votre entreprise, avec une<br />
                   cyberdéfense axé sur<br />
-                  l'innovation
+                  l&apos;innovation
                 </p>
               </div>
             </div>

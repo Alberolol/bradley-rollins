@@ -72,7 +72,7 @@ export default function Contact() {
               </h1>
               <p className="text-xl text-secondary max-w-3xl mx-auto">
                 Ready to discuss your project or have questions about my services? 
-                I'd love to hear from you and explore how we can work together.
+                I&apos;d love to hear from you and explore how we can work together.
               </p>
             </div>
           </div>

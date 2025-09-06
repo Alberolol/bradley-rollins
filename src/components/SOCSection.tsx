@@ -46,7 +46,7 @@ export default function SOCSection() {
               
               {/* Description */}
               <p className="text-lg text-secondary leading-relaxed">
-                Notre SOC (Centre d'opérations de sécurité) offre une surveillance 24/7/365 de votre environnement afin d'identifier toute activité malveillante et pouvoir prendre des mesures de protection rapides et nécessaires.
+                Notre SOC (Centre d&apos;opérations de sécurité) offre une surveillance 24/7/365 de votre environnement afin d&apos;identifier toute activité malveillante et pouvoir prendre des mesures de protection rapides et nécessaires.
               </p>
               
               {/* CTA Button */}

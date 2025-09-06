@@ -50,7 +50,7 @@ export default function Services() {
     },
     {
       title: 'Training & Development',
-      description: 'Customized training programs and workshops to enhance your team\'s skills and capabilities.',
+      description: 'Customized training programs and workshops to enhance your team&apos;s skills and capabilities.',
       features: [
         'Skill assessment',
         'Custom training programs',
@@ -122,7 +122,7 @@ export default function Services() {
               Ready to Get Started?
             </h2>
             <p className="text-xl text-secondary mb-8">
-              Let's discuss how these services can be tailored to meet your specific needs.
+              Let&apos;s discuss how these services can be tailored to meet your specific needs.
             </p>
             <a
               href="/contact"

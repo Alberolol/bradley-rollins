@@ -47,7 +47,7 @@ export default function TransitionSection() {
       if (rect.top <= windowHeight && rect.bottom >= 0) {
         // Section is in viewport
         const visibleTop = Math.max(0, windowHeight - rect.top)
-        const visibleHeight = Math.min(sectionHeight, visibleTop, rect.bottom)
+        // const visibleHeight = Math.min(sectionHeight, visibleTop, rect.bottom) // Removed unused variable
         const totalScrollDistance = sectionHeight + windowHeight
         const currentScroll = visibleTop
         

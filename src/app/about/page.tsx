@@ -59,10 +59,10 @@ export default function About() {
               </div>
               <div className="bg-accent rounded-lg p-8">
                 <h3 className="text-2xl font-bold text-foreground mb-4">
-                  Let's Work Together
+                  Let&apos;s Work Together
                 </h3>
                 <p className="text-secondary mb-6">
-                  Ready to take your project to the next level? I'd love to hear 
+                  Ready to take your project to the next level? I&apos;d love to hear 
                   about your goals and how I can help you achieve them.
                 </p>
                 <a
